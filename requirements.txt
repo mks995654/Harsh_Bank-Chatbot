@@ -1,0 +1,32 @@
+# Banking AI Chatbot - Python Dependencies
+
+# LangChain Framework
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+
+# Groq LLM Integration
+langchain-groq
+
+# Hugging Face Embeddings
+langchain-huggingface
+sentence-transformers
+
+# Vector Database
+faiss-cpu
+
+# PDF Processing
+pypdf
+
+# LangSmith Observability
+langsmith
+
+# Deep Learning Framework
+torch
+
+# Environment Configuration
+python-dotenv
+
+# SSL Certificate Handling
+truststore
