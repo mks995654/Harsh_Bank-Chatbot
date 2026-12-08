@@ -136,8 +136,6 @@ Performance and response-quality improvements will be validated through structur
 
 - `README.md`
 - `requirements.txt`
-- `.gitignore`
-- `.env.example`
 
 **src/**
 - `Harsh_Bank_1.ipynb`
