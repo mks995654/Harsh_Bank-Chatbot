@@ -1,8 +1,5 @@
-# Harsh_Bank-Chatbot
+# Harsh_Bank-Chatbot | PDF-Based RAG
 AI-powered banking chatbot showcasing iterative development, performance optimization, functional testing, and LangSmith-based execution tracing.
-
-# Banking AI Chatbot | PDF-Based RAG
-
 A banking-focused AI chatbot built using **Retrieval-Augmented Generation (RAG), LangChain, Hugging Face Embeddings, FAISS, Groq LLM, and LangSmith**.
 
 This project demonstrates the iterative development of a document-based question-answering system across three versions, focusing on modular architecture, retrieval optimization, vector database persistence, and LLM observability.
