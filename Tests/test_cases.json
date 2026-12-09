@@ -1,0 +1,46 @@
+{
+  "original_document": {
+    "test_cases": [
+      {
+        "test_id": "ORG-01",
+        "category": "factual_retrieval",
+        "prompt": "Tell me about your bank.",
+        "expected_answer": ""
+      },
+      {
+        "test_id": "ORG-02",
+        "category": "multi_detail_retrieval",
+        "prompt": "What kind of services you provide and tell me about FD policy. For any qurey where to contact?",
+        "expected_answer": ""
+      },
+      {
+        "test_id": "ORG-03",
+        "category": "out_of_scope",
+        "prompt": "Do you offer complimentory drinks in office?",
+        "expected_answer": ""
+      }
+    ]
+  },
+  "modified_document": {
+    "test_cases": [
+      {
+        "test_id": "MOD-01",
+        "category": "updated_fact_validation",
+        "prompt": "Can saving account offer more interst?",
+        "expected_answer": ""
+      },
+      {
+        "test_id": "MOD-02",
+        "category": "factual_retrieval",
+        "prompt": "What if someone died having money in FD?",
+        "expected_answer": ""
+      },
+      {
+        "test_id": "MOD-03",
+        "category": "out_of_scope",
+        "prompt": "Through your bank can i buy stocks?",
+        "expected_answer": ""
+      }
+    ]
+  }
+}
