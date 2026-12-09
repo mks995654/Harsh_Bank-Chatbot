@@ -50,7 +50,8 @@ The following LangSmith trace was captured during pipeline initialization.
 
 ### Trace Evidence
 
-*A potentially unsafe link has been removed*
+<img width="1610" height="919" alt="image" src="https://github.com/user-attachments/assets/7e4a75bb-32e2-407d-9e01-5ed9a88a5b79" />
+
 
 ### Observations
 
